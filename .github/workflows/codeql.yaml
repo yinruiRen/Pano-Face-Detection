@@ -3,8 +3,7 @@
 name: "CodeQL"
 
 on:
-  schedule:
-    - cron: "0 0 1 * *"
+  # Disabled automatic Ultralytics upstream CodeQL schedule for this fork.
   workflow_dispatch:
 
 jobs:

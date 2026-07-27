@@ -4,14 +4,8 @@
 
 name: CLA Assistant
 on:
-  issue_comment:
-    types:
-      - created
-  pull_request_target:
-    types:
-      - reopened
-      - opened
-      - synchronize
+  # Disabled automatic Ultralytics upstream CLA triggers for this fork.
+  workflow_dispatch:
 
 permissions:
   actions: write

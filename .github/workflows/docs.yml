@@ -15,10 +15,7 @@
 name: Publish Docs
 
 on:
-  push:
-    branches: [main]
-  pull_request_target:
-    branches: [main]
+  # Disabled automatic Ultralytics upstream docs publishing triggers for this fork.
   workflow_dispatch:
 
 jobs:

@@ -4,8 +4,7 @@
 name: Publish to PyPI
 
 on:
-  push:
-    branches: [main]
+  # Disabled automatic Ultralytics upstream PyPI publishing triggers for this fork.
   workflow_dispatch:
     inputs:
       pypi:

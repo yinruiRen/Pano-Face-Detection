@@ -5,11 +5,8 @@
 name: Ultralytics Actions
 
 on:
-  issues:
-    types: [opened, edited]
-  pull_request_target:
-    branches: [main]
-    types: [opened, closed, synchronize, review_requested]
+  # Disabled automatic Ultralytics upstream issue and PR formatting triggers for this fork.
+  workflow_dispatch:
 
 jobs:
   format:

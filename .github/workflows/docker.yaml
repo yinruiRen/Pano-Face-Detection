@@ -4,11 +4,7 @@
 name: Publish Docker Images
 
 on:
-  push:
-    branches: [main]
-    paths-ignore:
-      - "docs/**"
-      - "mkdocs.yml"
+  # Disabled automatic Ultralytics upstream Docker publishing triggers for this fork.
   workflow_dispatch:
     inputs:
       Dockerfile:

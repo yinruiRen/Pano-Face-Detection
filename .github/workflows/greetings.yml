@@ -3,10 +3,8 @@
 name: Greetings
 
 on:
-  pull_request_target:
-    types: [opened]
-  issues:
-    types: [opened]
+  # Disabled automatic Ultralytics upstream greeting triggers for this fork.
+  workflow_dispatch:
 
 jobs:
   greeting:
